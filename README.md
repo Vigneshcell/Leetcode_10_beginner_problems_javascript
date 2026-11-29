@@ -1,0 +1,2 @@
+# Leetcode_10_beginner_problems_javascript
+Leetcode_10_beginner_problems_javascript
