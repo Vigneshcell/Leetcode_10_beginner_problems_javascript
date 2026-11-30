@@ -103,3 +103,96 @@
  * counter.reset(); // 5
  * counter.decrement(); // 4
  */
+
+
+// 6.Problem - Allow One Function Call
+/**
+ * @param {Function} fn
+ * @return {Function}
+ */
+// var once = function(fn) {
+//     let called = false;
+//     return function(...args){
+//         if(!called) {
+//             called = true;
+//             return fn(...args);
+//         }
+//     }
+// };
+
+/**
+ * let fn = (a,b,c) => (a + b + c)
+ * let onceFn = once(fn)
+ *
+ * onceFn(1,2,3); // 6
+ * onceFn(2,3,6); // returns undefined without calling fn
+ */
+
+// 7.Problem - reverse an array without inBuilt reverse function
+// function reverseArray (arr) {
+//     let reversedArray = [];
+//     for(let i=arr.length-1;i>=0;i--){
+//         reversedArray.push(arr[i]);
+//     }
+//     return reversedArray;
+// };
+
+// console.log(reverseArray([1,2,3,4,5]));
+
+// 8.Problem - RemoveDuplicates
+// function removeDuplicates(arr) {
+//     let filteredArray = [];
+//     for(i=0;i<arr.length;i++){
+//         let isPresent = false;
+
+//         for (let j = 0; j < filteredArray.length; j++) {
+//             if (arr[i] === filteredArray[j]) {
+//                 isPresent = true;
+//                 break;
+//             }
+//         }
+
+//         if (!isPresent) {
+//             filteredArray.push(arr[i]);
+//         }
+//     }
+//     return filteredArray;
+// };
+
+// console.log(removeDuplicates([1, 2, 2, 3, 4, 4, 5]));
+
+// 9.Problem - Count even and odd numbers
+// function countEvenOddNumbers (arr) {
+//     let evenCount = 0;
+//     let oddCount = 0;
+//     for(i=0;i<arr.length;i++) {
+//         const currentNumber = arr[i];
+//         if(currentNumber % 2 == 0){
+//             evenCount++;
+//         } else {
+//             oddCount++;
+//         }
+//     }
+//     console.log("Even:",evenCount);
+//     console.log("Odd:",oddCount);
+// };
+// countEvenOddNumbers([1, 2, 3, 4, 5]);
+
+// 10.Problem - Check whether a property exists in a object
+// function checkPropertyExist(obj, keyToBeChecked) {
+//     for (let key in obj) {
+//         if (key === keyToBeChecked) {
+//             return true;
+//         }
+//     }
+
+//     return false;
+// }
+
+// const student = {
+//     name: "John",
+//     age: 21,
+//     grade: "A"
+// };
+
+// console.log(checkPropertyExist(student, "marksss")); 
